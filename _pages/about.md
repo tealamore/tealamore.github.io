@@ -23,6 +23,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Howdy! I'm <b>Teal Amore</b>, a Master's student in computer science at [Eastern Michigan University](https://www.emich.edu/). My work explores how we can digital health researches develop higher-quality applications and making digital health more resilient to real-world conditions.
+Howdy! I'm <b>Teal Amore</b>, a Master's student in computer science at [Eastern Michigan University](https://www.emich.edu/). My work explores how we can help digital health researchers develop higher-quality applications and make digital health more resilient to real-world conditions.
 
 Before transitioning into health-focused research, I spent nearly a decade as a software engineer and later conducted research in empirical software engineering, studying software testing practices and software engineering education.
